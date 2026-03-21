@@ -1,4 +1,3 @@
-# Crypto-Loans-Using-Bitcoin-Collateral-2026
 Learn how crypto loans using Bitcoin collateral work in 2026. Understand loan structures, risks, LTV strategies, and how to safely access liquidity.
 
 ---
